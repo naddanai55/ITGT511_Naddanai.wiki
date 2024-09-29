@@ -32,3 +32,6 @@ https://1drv.ms/v/s!AsgGW0WUvcQGgY5vzEP5ipQz6gBcVg?e=NgjFhD
 ● Blue fish will have a random status every 15 sec.
 
 ● Red fish will change to blue fish when they eat food.
+
+● Every fish avoids the skull.
+
