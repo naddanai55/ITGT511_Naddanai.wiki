@@ -20,7 +20,7 @@ https://1drv.ms/v/s!AsgGW0WUvcQGgY5vzEP5ipQz6gBcVg?e=NgjFhD
 
 ***
 
-### how to play:
+### overview:
 ● Left Mouse Button: Drop food (only one piece at a time).
 
 ● Spacebar: Reset the food.
@@ -28,3 +28,7 @@ https://1drv.ms/v/s!AsgGW0WUvcQGgY5vzEP5ipQz6gBcVg?e=NgjFhD
 ● Red Fish: Indicates hunger.
 
 ● Blue Fish: Indicates normal state.
+
+● Blue fish will have a random status every 15 sec.
+
+● Red fish will change to blue fish when they eat food.
